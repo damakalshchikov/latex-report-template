@@ -15,15 +15,9 @@
 
 ```
 latex-lab-template/
-├── .claude/                         # Настройки Claude Code
-│   ├── CLAUDE.md                        # Контекст проекта для Claude
-│   └── settings.json                    # Разрешённые команды Claude
 ├── .github/                         # GitHub Actions
 │   └── workflows/
-│       ├── build-latex.yml              # Компиляция PDF при push/PR
-│       ├── check-docs.yml               # Проверка согласованности README
-│       ├── claude-latex-review.yml      # Ревью LaTeX-кода
-│       └── claude.yml                   # Ассистент Claude по запросу (@claude)
+│       └── build-latex.yml              # Компиляция PDF при push/PR
 ├── .vscode/                         # Каталог с настройками
 │   ├── .settings-for-linux.json         # Шаблон настроек для Linux
 │   ├── .settings-for-macos.json         # Шаблон настроек для macOS
